@@ -4,16 +4,15 @@ Sub-Team Members Class ID:
 <br>5-2 23 Geovanni West
 
 <h3>Screenshots</h3>
-![Android Studio](https://raw.githubusercontent.com/GeoSnipes/Big-Data/master/ICP1/documentation/screenshots/Android%20Studio.jpg)
-<br>![GitHub Desktop](https://raw.githubusercontent.com/GeoSnipes/Big-Data/master/ICP1/documentation/screenshots/GitHub%20Desktop.png)
-<br>![IntelliJ](https://github.com/GeoSnipes/Big-Data/blob/master/ICP1/documentation/screenshots/IntelliJ.jpg?raw=true)
-<br>![PyCharm](https://github.com/GeoSnipes/Big-Data/blob/master/ICP1/documentation/screenshots/PyCharm.jpg?raw=true)
+<br><img alt="Android Studio" src="https://raw.githubusercontent.com/GeoSnipes/Big-Data/master/ICP1/documentation/screenshots/Android%20Studio.jpg" height=400px>
+<br><img alt="GitHub Desktop" src="https://raw.githubusercontent.com/GeoSnipes/Big-Data/master/ICP1/documentation/screenshots/GitHub%20Desktop.png" height="400px">
+<br><img alt="IntelliJ" src=https://github.com/GeoSnipes/Big-Data/blob/master/ICP1/documentation/screenshots/IntelliJ.jpg?raw=true" height="400px">
+<br><img alt="PyCharm" src="https://github.com/GeoSnipes/Big-Data/blob/master/ICP1/documentation/screenshots/PyCharm.jpg?raw=true" height="400px">
 <br>![Python](https://github.com/GeoSnipes/Big-Data/blob/master/ICP1/documentation/screenshots/Python.jpg?raw=true)
 <br>![Spark](https://github.com/GeoSnipes/Big-Data/blob/master/ICP1/documentation/screenshots/Spark.png?raw=true)
 <br>![Tensorflow](https://github.com/GeoSnipes/Big-Data/blob/master/ICP1/documentation/screenshots/TensorFlow.jpg?raw=true)
 <br>![Zenhub](https://github.com/GeoSnipes/Big-Data/blob/master/ICP1/documentation/screenshots/ZenHUb.png?raw=true)
-<br>![sbt](https://github.com/GeoSnipes/Big-Data/blob/master/ICP1/documentation/screenshots/sbt.png?raw=true)
-<img src="https://github.com/GeoSnipes/Big-Data/blob/master/ICP1/documentation/screenshots/sbt.png?raw=true" alt=sbt>
+<img src="https://github.com/GeoSnipes/Big-Data/blob/master/ICP1/documentation/screenshots/sbt.png?raw=true" alt=sbt height="400px">
 
 
 
