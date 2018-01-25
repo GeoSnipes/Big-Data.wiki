@@ -8,7 +8,7 @@ Sub-Team Members Class ID:
 <h3>Screenshots</h3>
 <div><br><p>GitHub Installation</p><img alt="GitHub Desktop Install Confirmation Screenshot" src="https://raw.githubusercontent.com/GeoSnipes/Big-Data/master/documentation/images - geovanni/GitHub%20Desktop.png" height="400px"></div>
 <div><br><p>ZenHub Installation</p><img alt="Zenhub Install Confirmation Screenshot" src="https://github.com/GeoSnipes/Big-Data/blob/master/documentation/images - geovanni/ZenHUb.png?raw=true" height="400px"></div>
-<div><br><p>IntelliJ Installation</p><img alt="IntelliJ Install Confirmation Screenshot" src=https://github.com/GeoSnipes/Big-Data/blob/master/documentation/images - geovanni/IntelliJ.jpg?raw=true" height="400px"></div>
+<div><br><p>IntelliJ Installation</p><img alt="IntelliJ Install Confirmation Screenshot" src="https://github.com/GeoSnipes/Big-Data/blob/master/documentation/images - geovanni/IntelliJ.jpg?raw=true" height="400px"></div>
 <div><br><p>PyCharm Installation</p><img alt="PyCharm Install Confirmation Screenshot" src="https://github.com/GeoSnipes/Big-Data/blob/master/documentation/images - geovanni/PyCharm.jpg?raw=true" height="400px"><p></p></div>
 <div><br><p>Android Studio Installation</p><img alt="Android Studio Install Confirmation Screenshot" src="https://raw.githubusercontent.com/GeoSnipes/Big-Data/master/documentation/images - geovanni/Android%20Studio.jpg" height=400px></div>
 <div><br><p>SBT Installation</p><img src="https://github.com/GeoSnipes/Big-Data/blob/master/documentation/images - geovanni/sbt.png?raw=true" alt="sbt Install Confirmation Screenshot" height="400px"><p></p></div>
