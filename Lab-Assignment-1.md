@@ -20,7 +20,7 @@ For this assignment, we have done in both Python by Geo and Scala by Pranoop. Th
 
 <p>Transformations is a function that produces new RDD from the existing RDDs. It takes RDD as input and produces one or more RDD as output.Actions are performed that does not change the RDD data. It performs action on the data without changing the data.</p>
 
-The below transformations are being used by us in this lab assignment.
+The below transformations and actions are being used by us in this lab assignment.
 
 * **map(func)** : Return a new distributed dataset formed by passing each element of the source through a function func.
 
@@ -29,6 +29,8 @@ The below transformations are being used by us in this lab assignment.
 * **reduceByKey(func,[numTasks])** : When called on a dataset of (K, V) pairs, returns a dataset of (K, V) pairs where the values for each key are aggregated using the given reduce function func, which must be of type (V,V) => V. Like in groupByKey, the number of reduce tasks is configurable through an optional second argument.
 
 * **sortByKey([ascending], [numTasks])** :  When called on a dataset of (K, V) pairs where K implements Ordered, returns a dataset of (K, V) pairs sorted by keys in ascending or descending order, as specified in the boolean ascending argument.
+
+* **saveAsTextFile** : rite the elements of the dataset as a text file (or set of text files) in a given directory in the local filesystem, HDFS or any other Hadoop-supported file system. Spark will call toString on each element to convert it to a line of text in the file.
 
 **Input Data**
 
