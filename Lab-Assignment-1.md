@@ -33,11 +33,14 @@ The below transformations and actions are being used by us in this lab assignmen
 * **saveAsTextFile** : rite the elements of the dataset as a text file (or set of text files) in a given directory in the local filesystem, HDFS or any other Hadoop-supported file system. Spark will call toString on each element to convert it to a line of text in the file.
 
 **Input Data**
+<p>we have taken movielens data set which consists of 1,00,000 movie ratings by 943 users on 1682 items.</p>
 
 ![](https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/Lab%201/documentation/Input%20data.png)
 <br>
 
-**Scala Code to Transform and perform Actions**
+**Scala Code performing Spark Transformations and Actions**
+<p>Here we have used initially the split function to split the columns separated by Tab. Then we mapped first column as a key and the each of the key to value 1. Then, we performed a reduceByKey transformation which works as a count function, giving number of times the key gets repeated, then we sorted out the duplicates, filtered the data for having value greater than 25 using filter command and then sorted the results in the descending order using sortBy transformation. Finally we saved the results into text file using saveAsTextFile Action.</p>
+
 ![](https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/Lab%201/documentation/lab%201%20scala%20code.png)
 
 **Python Code to Transform and perform Actions**
