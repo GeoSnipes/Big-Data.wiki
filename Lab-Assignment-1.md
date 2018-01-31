@@ -130,3 +130,9 @@ The below transformations and actions are being used by us in this lab assignmen
 <br>
 <br>
 ![](https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/Lab%201/documentation/bd%203.png)
+
+
+Source Code Link:
+Scala: https://github.com/GeoSnipes/Big-Data/tree/master/lab_assignments/Lab%201/src/Scala/CS5542-Lab1-SourceCode/Spark%20WordCount
+Python: https://github.com/GeoSnipes/Big-Data/tree/master/lab_assignments/Lab%201/src/Python
+
