@@ -15,13 +15,19 @@ For this assignment, we have done in both Python by Geo and Scala by Pranoop. Th
 * CreateZenHubTool Account with 3 milestones, and atleast 5 issues and show the analytics graph.
 
 
-**Spark Transformations and Actions: **
-Transformations is a function that produces new RDD from the existing RDDs. It takes RDD as input and produces one or more RDD as output.
+**Spark Transformations and Actions:**
+<p>A Spark transformation simply calls a Spark job, which may be written in Scala or Python and use SQL and Hive contexts. The Spark job resides in jar files or Python script files.</p>
 
-Actions are performed that does not change the RDD data. It performs action on the data without changing the data.
+<p>Transformations is a function that produces new RDD from the existing RDDs. It takes RDD as input and produces one or more RDD as output.Actions are performed that does not change the RDD data. It performs action on the data without changing the data.</p>
 
-ReduceByKey() : When called on a dataset of (K, V) pairs, returns a dataset of (K, V) pairs where the values for each key are aggregated using the given reduce function func, which must be of type (V,V) => V.
+The below transformations are being used by us in this lab assignment.
 
-sortByKey(): When called on a dataset of (K, V) pairs where K implements Ordered, returns a dataset of (K, V) pairs sorted by keys in ascending or descending order, as specified in the boolean ascending argument.
+map(func) : Return a new distributed dataset formed by passing each element of the source through a function func.
 
-filter(): Returns a new dataset formed by selecting those elements of the source on which func returns true
+filter(func) : 	Return a new dataset formed by selecting those elements of the source on which func returns true.
+
+reduceByKey(func,[numTasks]) : When called on a dataset of (K, V) pairs, returns a dataset of (K, V) pairs where the values for each key are aggregated using the given reduce function func, which must be of type (V,V) => V. Like in groupByKey, the number of reduce tasks is configurable through an optional second argument.
+
+sortByKey([ascending], [numTasks]) :  When called on a dataset of (K, V) pairs where K implements Ordered, returns a dataset of (K, V) pairs sorted by keys in ascending or descending order, as specified in the boolean ascending argument.
+
+
