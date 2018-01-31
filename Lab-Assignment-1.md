@@ -40,6 +40,7 @@ The below transformations are being used by us in this lab assignment.
 
 **Python Code to Transform and perform Actions**
 ![](https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/la1/documentation/la1_code.png)
+<br>
 
 **Output from Python**
 ![](https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/la1/documentation/la1_partoutput.png)
