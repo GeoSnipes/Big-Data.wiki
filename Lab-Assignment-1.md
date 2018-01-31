@@ -34,35 +34,35 @@ The below transformations and actions are being used by us in this lab assignmen
 
 **Input Data**
 
-![](https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/la1/documentation/Input%20data.png)
+![](https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/Lab%201/documentation/Input%20data.png)
 <br>
 
 **Scala Code to Transform and perform Actions**
-![](https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/la1/documentation/lab%201%20scala%20code.png)
+![](https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/Lab%201/documentation/lab%201%20scala%20code.png)
 
 **Python Code to Transform and perform Actions**
-![](https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/la1/documentation/la1_code.png)
+![](https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/Lab%201/documentation/la1_code.png)
 <br>
 
 **Output from Python**
 
-![](https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/la1/documentation/la1_partoutput.png)
+![](https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/Lab%201/documentation/la1_partoutput.png)
 
 **Output from Scala**
 
-![](https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/la1/documentation/scala%20op%201.png)
+![](https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/Lab%201/documentation/scala%20op%201.png)
 <br>
 <br>
-![](https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/la1/documentation/scala%20op%202.png)
+![](https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/Lab%201/documentation/scala%20op%202.png)
 <br>
 <br>
-![](https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/la1/documentation/scala%20op%203.png)
+![](https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/Lab%201/documentation/scala%20op%203.png)
 <br>
 <br>
-![](https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/la1/documentation/scala%20op%204.png)
+![](https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/Lab%201/documentation/scala%20op%204.png)
 <br>
 <br>
-![](https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/la1/documentation/scala%20op%205.png)
+![](https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/Lab%201/documentation/scala%20op%205.png)
 <br>
 <br>
 
