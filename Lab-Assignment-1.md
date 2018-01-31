@@ -30,5 +30,18 @@ The below transformations are being used by us in this lab assignment.
 
 * **sortByKey([ascending], [numTasks])** :  When called on a dataset of (K, V) pairs where K implements Ordered, returns a dataset of (K, V) pairs sorted by keys in ascending or descending order, as specified in the boolean ascending argument.
 
+**Input Data**
+
+![](https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/la1/documentation/Input%20data.png)
+<br>
+
+**Scala Code to Transform and perform Actions**
+![](https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/la1/documentation/lab%201%20scala%20code.png)
+
+**Python Code to Transform and perform Actions**
+![](https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/la1/documentation/la1_code.png)
+
+**Output from Python**
+![](https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/la1/documentation/la1_partoutput.png)
 
 
