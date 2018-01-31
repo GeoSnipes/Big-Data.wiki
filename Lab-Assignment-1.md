@@ -46,12 +46,20 @@ The below transformations are being used by us in this lab assignment.
 
 ![](https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/la1/documentation/la1_partoutput.png)
 
-*Output from Scala*
+**Output from Scala**
 
 ![](https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/la1/documentation/scala%20op%201.png)
 <br>
+<br>
 ![](https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/la1/documentation/scala%20op%202.png)
+<br>
 <br>
 ![](https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/la1/documentation/scala%20op%203.png)
 <br>
+<br>
 ![](https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/la1/documentation/scala%20op%204.png)
+<br>
+<br>
+![](https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/la1/documentation/scala%20op%205.png)
+<br>
+<br>
