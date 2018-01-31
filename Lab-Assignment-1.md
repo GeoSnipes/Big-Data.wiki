@@ -6,14 +6,15 @@ Class id: 15
 Member 2 Name: Geovanni, West
 Class id: 23
 
+For this assignment, we have done in both Python by Geo and Scala by Pranoop. There is an equal contribution from both of us.
 
-Contribution: We both contributed equally towards this assignment.
+**Objective:**
 
-**The Objective of the Lab Assignment 1 is: **
+* Using Spark Transformations and Actions,we need to find the users who have rated more than 25 items from a movielens data set which consists of 1,00,000 movie ratings by 943 users on 1682 items.
+* Create GitHub Account
+* CreateZenHubTool Account with 3 milestones, and atleast 5 issues and show the analytics graph.
 
-Write Spark Transformations and Actions to find the users who have rated more than 25 items.
-Create GitHub Account
-CreateZenHubTool Account
+
 **Spark Transformations and Actions: **
 Transformations is a function that produces new RDD from the existing RDDs. It takes RDD as input and produces one or more RDD as output.
 
