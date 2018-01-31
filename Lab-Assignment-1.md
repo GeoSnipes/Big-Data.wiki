@@ -74,14 +74,17 @@ The below transformations and actions are being used by us in this lab assignmen
 
 **Github Remote Repository:**
 <p> We have created the Github Repository named Bigdata in Geo's github</p>
+
 ![](https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/Lab%201/documentation/github%20repo.png)
 
 **Cloning the repository to desktop:**
 <p> I then cloned it to the local and made changes to the source code for scala. Similarly , he made for the Python and included our screen shots</p>
+
 ![](https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/Lab%201/documentation/github%20clone.png)
 
 **Cloned folder in local:**
 <p> This is the folder after cloning into our local system</p>
+
 ![](https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/Lab%201/documentation/folder%20in%20local%20system.png)
 
 **LabAssignments and ICP folder in the main folder:**
@@ -89,18 +92,22 @@ The below transformations and actions are being used by us in this lab assignmen
 
 **Lab 1 Folder:**
 <p>Displaying Lab 1 Folder</p>
+
 ![](https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/Lab%201/documentation/lab1%20folder.png)
 
 **Documentation and Source folders in Lab 1:**
 <p> Created documentation and source folders in the Lab 1 folder</p>
+
 ![](https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/Lab%201/documentation/doc%20and%20source.png)
 
 **Screenshots in documentation folder:**
 <p> Inlcuded screenshots in the documentation folder</p>
+
 ![](https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/Lab%201/documentation/scrnshots%20doc.png)
 
 **Source code for Python and Scala in Source Code Folder:**
 <p>Included source code in the src folder</p>
+
 ![](https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/Lab%201/documentation/source%20code%20folder.png)
 
 **Zenhub:**
