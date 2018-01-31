@@ -65,3 +65,51 @@ The below transformations and actions are being used by us in this lab assignmen
 ![](https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/la1/documentation/scala%20op%205.png)
 <br>
 <br>
+
+
+**GitHub Account**
+
+**Github Remote Repository:**
+![](https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/Lab%201/documentation/github%20repo.png)
+
+**Cloning the repository to desktop:**
+![](https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/Lab%201/documentation/github%20clone.png)
+
+**Cloned folder in local:**
+![](https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/Lab%201/documentation/folder%20in%20local%20system.png)
+
+**LabAssignments and ICP folder in the main folder:**
+![](https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/Lab%201/documentation/lab%20assignments%20folder.png)
+
+**Lab 1 Folder:**
+![](https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/Lab%201/documentation/lab1%20folder.png)
+
+**Documentation and Source folders in Lab 1:**
+![](https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/Lab%201/documentation/doc%20and%20source.png)
+
+**Screenshots in documentation folder:**
+![](https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/Lab%201/documentation/scrnshots%20doc.png)
+
+**Source code for Python and Scala in Source Code Folder:**
+![](https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/Lab%201/documentation/source%20code%20folder.png)
+
+**Zenhub:**
+
+**Issues:**
+![](https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/Lab%201/documentation/Issues.png)
+
+**Zenhub Board:**
+![](https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/Lab%201/documentation/board.png)
+
+**Milestones**
+![](https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/Lab%201/documentation/Milestones.png)
+
+**Burndown Charts or Graphs:**
+
+![](https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/Lab%201/documentation/bd%201.png)
+<br>
+<br>
+![](https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/Lab%201/documentation/bd%202.png)
+<br>
+<br>
+![](https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/Lab%201/documentation/bd%203.png)
