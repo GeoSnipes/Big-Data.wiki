@@ -23,7 +23,7 @@ Separate investigations by the Defense Science Board and a USAF "blue ribbon" pa
 
 
 **Output**
-![](https://github.com/GeoSnipes/Big-Data/blob/master/ICP/icp2/documentation/icp2_%20output.png)
+![](https://github.com/GeoSnipes/Big-Data/blob/master/ICP/icp2/documentation/icp2_output.png)
 
 
 
