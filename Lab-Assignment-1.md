@@ -22,12 +22,13 @@ For this assignment, we have done in both Python by Geo and Scala by Pranoop. Th
 
 The below transformations are being used by us in this lab assignment.
 
-map(func) : Return a new distributed dataset formed by passing each element of the source through a function func.
+* **map(func)** : Return a new distributed dataset formed by passing each element of the source through a function func.
 
-filter(func) : 	Return a new dataset formed by selecting those elements of the source on which func returns true.
+* **filter(func)** : 	Return a new dataset formed by selecting those elements of the source on which func returns true.
 
-reduceByKey(func,[numTasks]) : When called on a dataset of (K, V) pairs, returns a dataset of (K, V) pairs where the values for each key are aggregated using the given reduce function func, which must be of type (V,V) => V. Like in groupByKey, the number of reduce tasks is configurable through an optional second argument.
+* **reduceByKey(func,[numTasks])** : When called on a dataset of (K, V) pairs, returns a dataset of (K, V) pairs where the values for each key are aggregated using the given reduce function func, which must be of type (V,V) => V. Like in groupByKey, the number of reduce tasks is configurable through an optional second argument.
 
-sortByKey([ascending], [numTasks]) :  When called on a dataset of (K, V) pairs where K implements Ordered, returns a dataset of (K, V) pairs sorted by keys in ascending or descending order, as specified in the boolean ascending argument.
+* **sortByKey([ascending], [numTasks])** :  When called on a dataset of (K, V) pairs where K implements Ordered, returns a dataset of (K, V) pairs sorted by keys in ascending or descending order, as specified in the boolean ascending argument.
+
 
 
