@@ -4,6 +4,29 @@ Sub-Team Members Class ID:
 
 <hr>
 
+
+**Spark Transformations and Actions:**
+<p>A Spark transformation simply calls a Spark job, which may be written in Scala or Python and use SQL and Hive contexts. The Spark job resides in jar files or Python script files.</p>
+
+<p>Transformations is a function that produces new RDD from the existing RDDs. It takes RDD as input and produces one or more RDD as output.Actions are performed that does not change the RDD data. It performs action on the data without changing the data.</p>
+
+The below transformations and actions are being used by us in this lab assignment.
+
+* **map(func)** : Return a new distributed dataset formed by passing each element of the source through a function func.
+
+* **flatMap(func)** : 	Similar to map, but each input item can be mapped to 0 or more output items (so func should return a Seq rather than a single item).
+
+* **groupByKey(func,[numTasks])** : When called on a dataset of (K, V) pairs, returns a dataset of (K, Iterable<V>) pairs. 
+Note: If you are grouping in order to perform an aggregation (such as a sum or average) over each key, using reduceByKey or aggregateByKey will yield much better performance. 
+Note: By default, the level of parallelism in the output depends on the number of partitions of the parent RDD. You can pass an optional numTasks argument to set a different number of tasks.
+
+* **sortByKey([ascending], [numTasks])** :  When called on a dataset of (K, V) pairs where K implements Ordered, returns a dataset of (K, V) pairs sorted by keys in ascending or descending order, as specified in the boolean ascending argument.
+
+* **saveAsTextFile** : rite the elements of the dataset as a text file (or set of text files) in a given directory in the local filesystem, HDFS or any other Hadoop-supported file system. Spark will call toString on each element to convert it to a line of text in the file.
+
+
+
+
 <p>This ICP is mainly about applying Spark Transformations and Actions</p>
 
 <p>The use case will be like, we will be given a set of words or paragraph. We need to identify the words which start with the same letter, group them and form tuples and show them in such a way that it contains the starting letter and the words starting with it. Let us take an example for this ICP</p>
