@@ -22,15 +22,16 @@ Separate investigations by the Defense Science Board and a USAF "blue ribbon" pa
 ![](https://github.com/GeoSnipes/Big-Data/blob/master/ICP/icp2/documentation/icp2_%20code.png)
 
 <br>
-<hr>
+
 **Steps to reporduce the output:**
+
 * 1. First we load the TextFile into a variable file.
 * 1. Then we split the text with blankspace parameter in such a way that all the words get separated and becomes an individual word.
 * 1. Then we apply a flatMap transformation to the individual words.
 * 1. Then we apply map transformation to the words as the first letter of each individual word and then the word. Eg: (K, Kangaroo)(K, Kingfisher)
 * 1. Then we have done the groupByKey transformation and append them to a list. (K, Kangaraoo, Kingfisher)
 * 1. Now we write this list into a text file using saveAsTextFile action.
-<hr>
+
 <br>
 
 
