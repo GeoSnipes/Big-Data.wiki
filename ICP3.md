@@ -16,7 +16,15 @@ Then we load and parse the data
 ![](https://github.com/GeoSnipes/Big-Data/blob/master/ICP/icp3/Documentation/Linear.png)
 
 Then we build the model
-![](https://github.com/GeoSnipes/Big-Data/blob/master/ICP/icp3/Documentation/.png)
+![](https://github.com/GeoSnipes/Big-Data/blob/master/ICP/icp3/Documentation/Build%20linear.JPG)
+
+<p> Using small batches of random data (stochastic training). In this case, stochastic gradient descent. Ideally we should use all data but expensive. Instead we use a different subset everytime. Its also cheap and benificial.</p>
+
+<p> Now, we evaluate training mean square error and test mean square error</p>
+
+
+
+
 
 
 
