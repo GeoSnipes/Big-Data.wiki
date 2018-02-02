@@ -28,8 +28,7 @@ Then we build the model
 
 
 **Results**
-
-
+![](https://github.com/GeoSnipes/Big-Data/blob/master/ICP/icp3/Documentation/Linear.png)
 
 
 
