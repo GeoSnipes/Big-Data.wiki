@@ -10,6 +10,9 @@ This ICP is related to get familiar with concepts of Linear Regression, Supervis
 <p>In Linear Regression, first we read data, generate training and test data in a particular ratio (We have taken 70-30 ratio in this ICP). Then we build model, evaluate training and test error, then save and load model.</p>
 
 **Input Data:** 
+![](https://github.com/GeoSnipes/Big-Data/blob/master/ICP/icp3/Documentation/Input%20Data.png)
+
+Then we load and parse the data
 
 
 
