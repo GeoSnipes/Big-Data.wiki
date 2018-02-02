@@ -24,6 +24,7 @@ Then we build the model
 ![](https://github.com/GeoSnipes/Big-Data/blob/master/ICP/icp3/Documentation/MSE%20eval.JPG)
 
 <p>Next we save and load the result into file</p>
+
 ![](https://github.com/GeoSnipes/Big-Data/blob/master/ICP/icp3/Documentation/save%20and%20load%20linear.JPG)
 
 
