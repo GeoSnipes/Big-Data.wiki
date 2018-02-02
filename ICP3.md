@@ -13,7 +13,10 @@ This ICP is related to get familiar with concepts of Linear Regression, Supervis
 ![](https://github.com/GeoSnipes/Big-Data/blob/master/ICP/icp3/Documentation/Input%20Data.png)
 
 Then we load and parse the data
+![](https://github.com/GeoSnipes/Big-Data/blob/master/ICP/icp3/Documentation/Linear.png)
 
+Then we build the model
+![](https://github.com/GeoSnipes/Big-Data/blob/master/ICP/icp3/Documentation/.png)
 
 
 
