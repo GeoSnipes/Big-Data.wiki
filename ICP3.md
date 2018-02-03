@@ -39,4 +39,28 @@ This ICP is related to get familiar with concepts of Linear Regression, Supervis
 
 # **K - Means Clustering**
 
+<p> K - Means Clustering is a unsupervised learning, which does a task of grouping a set of objects in such a way that objects in the same group(called cluster) are more similar to each other than to those in other clusters.</p>
+
+<p>Clustering algorithms mainly rely upon distance metric between data points</p>
+
+<p>It also minimizes inter-class similarity and maximizes intra-class similarity</p>
+
+<p>In K-Means clustering, 'K' stands for number of clusters, it is typically a user input to the algorithm. It is iterative in nature.</p>
+
+<p>The basic idea in this method is partitioning and similarity measure using Eucledian distance and assigning data points to the nearest cluster. </p>
+
+<p>The main goal is to minimize the squared error</p>
+
+<p> So in this example, for the 3D Road Network Data, we apply both K = 3 and K = 4.</p>
+
+**Case 1: K = 3**
+
+* Within Set Sum of Squared Errors = 8.58246791862488E14
+
+
+
+**Case 2 : K = 4**
+
+* Within Set Sum of Squared Errors = 2.031178299721398E14
+
 
