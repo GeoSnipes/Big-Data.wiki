@@ -55,12 +55,27 @@ This ICP is related to get familiar with concepts of Linear Regression, Supervis
 
 **Case 1: K = 3**
 
-* Within Set Sum of Squared Errors = 8.58246791862488E14
+**Source Code:**
+![](https://github.com/GeoSnipes/Big-Data/blob/master/ICP/icp3/Documentation/K%20Means%2C%20K%3D3.png)
+
+**Outlier Point:**
+![](https://github.com/GeoSnipes/Big-Data/blob/master/ICP/icp3/Documentation/k%20means%203%20out%20of%20bounds.JPG)
+
+* **Within Set Sum of Squared Errors** = 8.58246791862488E14
 
 
 
 **Case 2 : K = 4**
 
-* Within Set Sum of Squared Errors = 2.031178299721398E14
+**Source Code:**
+![](https://github.com/GeoSnipes/Big-Data/blob/master/ICP/icp3/Documentation/K%20Means%2C%20K%20%3D%204.png)
+
+**Outlier Point 1:**
+![](https://github.com/GeoSnipes/Big-Data/blob/master/ICP/icp3/Documentation/k%20means%204%20out%20of%20order.JPG)
+
+**Outlier Point 2:**
+![]( https://github.com/GeoSnipes/Big-Data/blob/master/ICP/icp3/Documentation/k%20means%204%20out%20of%20order%202.JPG)
+
+* **Within Set Sum of Squared Errors** = 2.031178299721398E14
 
 
