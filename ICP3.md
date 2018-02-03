@@ -31,6 +31,6 @@ This ICP is related to get familiar with concepts of Linear Regression, Supervis
 **Results**
 ![](https://github.com/GeoSnipes/Big-Data/blob/master/ICP/icp3/Documentation/Linear.png)
 
-<p>**Training Mean Squared Error** = 1.95062302120918E16</p>
-<p>**Test Mean Squared Error** = 1.9596847563029088E16</p>
+**<p>Training Mean Squared Error** = 1.95062302120918E16</p>
+**<p>Test Mean Squared Error** = 1.9596847563029088E16</p>
 
