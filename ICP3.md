@@ -13,10 +13,10 @@ This ICP is related to get familiar with concepts of Linear Regression, Supervis
 **Input Data:** 
 ![](https://github.com/GeoSnipes/Big-Data/blob/master/ICP/icp3/Documentation/Input%20Data.png)
 
-Then we load and parse the data
+**Then we load and parse the data**
 ![](https://github.com/GeoSnipes/Big-Data/blob/master/ICP/icp3/Documentation/Linear.png)
 
-Then we build the model
+**Then we build the model**
 ![](https://github.com/GeoSnipes/Big-Data/blob/master/ICP/icp3/Documentation/Build%20linear.JPG)
 
 <p> Using small batches of random data (stochastic training). In this case, stochastic gradient descent. Ideally we should use all data but expensive. Instead we use a different subset everytime. Its also cheap and benificial.</p>
@@ -25,13 +25,12 @@ Then we build the model
 ![](https://github.com/GeoSnipes/Big-Data/blob/master/ICP/icp3/Documentation/MSE%20eval.JPG)
 
 <p>Next we save and load the result into file</p>
-
 ![](https://github.com/GeoSnipes/Big-Data/blob/master/ICP/icp3/Documentation/save%20and%20load%20linear.JPG)
 
 
 **Results**
 ![](https://github.com/GeoSnipes/Big-Data/blob/master/ICP/icp3/Documentation/Linear.png)
 
-**Training Mean Squared Error** = 1.95062302120918E16
-**Test Mean Squared Error** = 1.9596847563029088E16
+<p>**Training Mean Squared Error** = 1.95062302120918E16</p>
+<p>**Test Mean Squared Error** = 1.9596847563029088E16</p>
 
