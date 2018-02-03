@@ -34,3 +34,9 @@ This ICP is related to get familiar with concepts of Linear Regression, Supervis
 **<p>Training Mean Squared Error** = 1.95062302120918E16</p>
 **<p>Test Mean Squared Error** = 1.9596847563029088E16</p>
 
+<hr>
+<hr>
+
+# **K - Means Clustering**
+
+
