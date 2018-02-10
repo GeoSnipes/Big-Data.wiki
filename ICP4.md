@@ -54,6 +54,21 @@ print("False positive rate: {:.2f}".format(metrics.falsePositiveRate(0.0)))
 print("Specificity: {:.2f}".format(1 - metrics.falsePositiveRate(1.0)))
 print("Precision: {:.2f}".format(metrics.precision(0.0)))</code></pre>
 
+MultiClassMetrics takes only uses pairs of floats so on each line of input I split the classes(man or woman) by space
+then I return 0 if is a man or 1 if is a woman:
+<br>exp_pre = data.map(lambda line: [(float(0) if x == 'man' else float(1)) for x in line.split(' ')]).cache()
+
+I then convert the data into a confusion matrix:
+<br>metrics = MulticlassMetrics(exp_pre)
+
+I then use the inbuilt methods to produce the output formatted to two decimal places:
+<br>print("Accuracy: {}".format(metrics.accuracy))
+<br>print("Misclassification rate: {:.2f}".format(1-metrics.accuracy))
+<br>print("True positive rate: {:.2f}".format(metrics.truePositiveRate(0.0)))
+<br>print("False positive rate: {:.2f}".format(metrics.falsePositiveRate(0.0)))
+<br>print("Specificity: {:.2f}".format(1 - metrics.falsePositiveRate(1.0)))
+<br>print("Precision: {:.2f}".format(metrics.precision(0.0)))
+
 <h3>Code Input</h3>
 <pre>man woman
 man man
