@@ -87,6 +87,7 @@ I then use the inbuilt methods to produce the output formatted to two decimal pl
 <h3>Code Output</h3>
 <img src="https://github.com/GeoSnipes/Big-Data/blob/master/ICP/icp4/Documentation/icp4_pyspark.jpg?raw=true" alt="output">
 
+<hr>
 
 **Summary**
 <p> Based on the output, we can conclude that: </p>
