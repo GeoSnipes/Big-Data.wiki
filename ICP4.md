@@ -88,7 +88,8 @@ I then use the inbuilt methods to produce the output formatted to two decimal pl
 <img src="https://github.com/GeoSnipes/Big-Data/blob/master/ICP/icp4/Documentation/icp4_pyspark.jpg?raw=true" alt="output">
 
 
-<p> Based on the output, we can conclude that: 
-1. It has a good accuracy, but not the best accurate model with an accuracy of above average of 70%.
-1. From the value of precision, we can also say that it is not so economic model. 
+<p> Based on the output, we can conclude that: </p>
+* It has a good accuracy, but not the best accurate model with an accuracy of above average of 70%.
+<br>
+* From the value of precision, we can also say that it is not so economic model. 
 
