@@ -19,10 +19,6 @@
 
 <br><li><span>Prevalence</span> How often does the yes condition actually occur in our sample? actual yes/total </li></ul></p>
 <hr>
-<h3>PySpark Code</h3>
-<pre><code>"""We have a test dataset of 10 records with expected outcomes and a set of predictions.
- Calculate the Confusion Matrix for the below data(using code)."""
-
 <h3>Code Input</h3>
 <pre>man woman
 man man
@@ -34,6 +30,11 @@ woman woman
 man man
 man woman
 woman woman</pre>
+
+<h3>PySpark Code</h3>
+<pre><code>"""We have a test dataset of 10 records with expected outcomes and a set of predictions.
+ Calculate the Confusion Matrix for the below data(using code)."""
+
 
 from pyspark import SparkContext, SparkConf
 from pyspark.mllib.evaluation import MulticlassMetrics
