@@ -23,6 +23,18 @@
 <pre><code>"""We have a test dataset of 10 records with expected outcomes and a set of predictions.
  Calculate the Confusion Matrix for the below data(using code)."""
 
+<h3>Code Input</h3>
+<pre>man woman
+man man
+woman woman
+man man
+woman man
+woman woman
+woman woman
+man man
+man woman
+woman woman</pre>
+
 from pyspark import SparkContext, SparkConf
 from pyspark.mllib.evaluation import MulticlassMetrics
 
@@ -68,18 +80,6 @@ I then use the inbuilt methods to produce the output formatted to two decimal pl
 <br>print("False positive rate: {:.2f}".format(metrics.falsePositiveRate(0.0)))
 <br>print("Specificity: {:.2f}".format(1 - metrics.falsePositiveRate(1.0)))
 <br>print("Precision: {:.2f}".format(metrics.precision(0.0)))
-
-<h3>Code Input</h3>
-<pre>man woman
-man man
-woman woman
-man man
-woman man
-woman woman
-woman woman
-man man
-man woman
-woman woman</pre>
 
 <h3>Code Output</h3>
 <img src="https://github.com/GeoSnipes/Big-Data/blob/master/ICP/icp4/Documentation/icp4_pyspark.jpg?raw=true" alt="output">
