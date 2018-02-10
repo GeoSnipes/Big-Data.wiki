@@ -7,19 +7,19 @@
 
 ![](https://github.com/GeoSnipes/Big-Data/blob/master/ICP/icp4/Documentation/confusion_matrix_1.png)
 
-<p><ul><li><span>Accuracy:</span> It determines the overall predicted accuracy of the model. It is calculated as Accuracy  = (True Positives + True Negatives)/(True Positives + True Negatives + False Positives + False Negatives)</li>
+<p><ul><li><span>**Accuracy**:</span> It determines the overall predicted accuracy of the model. It is calculated as Accuracy  = (True Positives + True Negatives)/(True Positives + True Negatives + False Positives + False Negatives)</li>
 
-<br><li><span>Misclassification Rate:</span> Also known as "Error Rate". Overall, how often is it wrong? (FP+FN)/total. Equivalent to 1 - Accuracy</li>
+<br><li><span>**Misclassification Rate**:</span> Also known as "Error Rate". Overall, how often is it wrong? (FP+FN)/total. Equivalent to 1 - Accuracy</li>
 
-<br><li><span>True Positive Rate (TPR):</span>  Indicates how many positive values, out of all the positive values, have been correctly predicted. The formula to calculate the true positive rate is (TP/(TP + FN)). Also, TPR =  1 - False Negative Rate. </li>
+<br><li><span>**True Positive Rate (TPR)**:</span>  Indicates how many positive values, out of all the positive values, have been correctly predicted. The formula to calculate the true positive rate is (TP/(TP + FN)). Also, TPR =  1 - False Negative Rate. </li>
 
-<br><li><span>False Positive Rate (FPR):</span> Indicates how many negative values, out of all the negative values, have been incorrectly predicted. The formula to calculate the false positive rate is (FP/(FP + TN)). Also, FPR = 1 - True Negative Rate.</li>
+<br><li><span>**False Positive Rate (FPR):**</span> Indicates how many negative values, out of all the negative values, have been incorrectly predicted. The formula to calculate the false positive rate is (FP/(FP + TN)). Also, FPR = 1 - True Negative Rate.</li>
 
-<br><li><span>Specificity: </span>  When it's actually no, how often does it predict no?o TN/actual. Equivalent to 1 - False Positive Rate. </li>
+<br><li><span>**Specificity**: </span>  When it's actually no, how often does it predict no?o TN/actual. Equivalent to 1 - False Positive Rate. </li>
 
-<br><li><span>Precision: </span> It indicates how many values, out of all the predicted positive values, are actually positive. It is formulated as:(TP / TP + FP). F Score: F score is the harmonic mean of precision and recall. It lies between 0 and 1. Higher the value, better the model. It is formulated as 2((precision*recall) / (precision+recall)). </li>
+<br><li><span>**Precision:** </span> It indicates how many values, out of all the predicted positive values, are actually positive. It is formulated as:(TP / TP + FP). F Score: F score is the harmonic mean of precision and recall. It lies between 0 and 1. Higher the value, better the model. It is formulated as 2((precision*recall) / (precision+recall)). </li>
 
-<br><li><span>Prevalence</span> How often does the yes condition actually occur in our sample? actual yes/total </li></ul></p>
+<br><li><span>**Prevalence:**</span> How often does the yes condition actually occur in our sample? actual yes/total </li></ul></p>
 <hr>
 <h3>Code Input</h3>
 <pre>man woman
