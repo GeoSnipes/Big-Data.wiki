@@ -7,7 +7,7 @@
 
 ![](https://github.com/GeoSnipes/Big-Data/blob/master/ICP/icp4/Documentation/confusion_matrix_1.png)
 
-<p><ul><li><span>**Accuracy**:</span> It determines the overall predicted accuracy of the model. It is calculated as Accuracy  = (True Positives + True Negatives)/(True Positives + True Negatives + False Positives + False Negatives)</li>
+<p><ul><li><span><h3>Accuracy:</h3></span> It determines the overall predicted accuracy of the model. It is calculated as Accuracy  = (True Positives + True Negatives)/(True Positives + True Negatives + False Positives + False Negatives)</li>
 
 <br><li><span>**Misclassification Rate**:</span> Also known as "Error Rate". Overall, how often is it wrong? (FP+FN)/total. Equivalent to 1 - Accuracy</li>
 
