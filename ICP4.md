@@ -5,6 +5,8 @@
 <h1>Confusion Matrix</h1>
 <p>A confusion matrix is a table that is often used to describe the performance of a classification model (or "classifier") on a set of test data for which the true values are known.</p>
 
+![](https://github.com/GeoSnipes/Big-Data/blob/master/ICP/icp4/Documentation/confusion_matrix_1.png)
+
 <p><ul><li><span>Accuracy:</span> It determines the overall predicted accuracy of the model. It is calculated as Accuracy  = (True Positives + True Negatives)/(True Positives + True Negatives + False Positives + False Negatives)</li>
 
 <br><li><span>Misclassification Rate:</span> Also known as "Error Rate". Overall, how often is it wrong? (FP+FN)/total. Equivalent to 1 - Accuracy</li>
