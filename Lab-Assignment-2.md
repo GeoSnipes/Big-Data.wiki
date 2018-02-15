@@ -208,7 +208,7 @@ When we changed to 70-30 split ratio, the accuracy increased to almost double th
 
 ![](https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/Lab%202/part2/documentation/naive%20new.png)
  
-
+**Source Code Link for Image Classification:** https://github.com/GeoSnipes/Big-Data/tree/master/lab_assignments/Lab%202/part2/source
 
 
 
