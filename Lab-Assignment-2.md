@@ -116,7 +116,7 @@ Using the Clarifai API, it sends the main frames off to Clarifai which then resp
 <img src="https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/Lab%202/part1/documentation/imgAnnotateOutput.png" alt="image annotation image output">
 Based on each main frame image, display it and add its annotation randomly on the image.
 
-
+**Source Code for Part 1:** https://github.com/GeoSnipes/Big-Data/tree/master/lab_assignments/Lab%202/part1/src/src/main/java
 
 <hr>
 <h1>Lab 2 Part 2</h1>
