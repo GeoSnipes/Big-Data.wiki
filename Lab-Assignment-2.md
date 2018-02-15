@@ -17,3 +17,15 @@ Then run Image Annotation, which:
 
 <hr>
 <h1>Lab 2 Part 2</h1>
+
+**Objective:**
+<p>The objective is to classify the images collected from videos or data set which is used above using the below classification algorithms and then compare and contrast their accuracy.</p>
+1. Random Forest
+1. Decision Tree and 
+1. Naive Bayes
+
+**Features:**
+
+
+
+
