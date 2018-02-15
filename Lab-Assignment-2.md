@@ -91,6 +91,19 @@ There are 2 main parameters which are very important in the random forest. They 
 **`Naive Bayes Code Snippet and Output:`**
 ![](https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/Lab%202/part2/documentation/Naive%20code%20and%20ouptut.png)
 
+**`Summary:`**
+![](https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/Lab%202/part2/documentation/accuracy%20comparison.JPG)
+
+<p> From the above table, we can summarize that Random Forest is the best classification method for image classification. It is obvious because, it selects the best decision tree. So, it has the best accuracy than the other two models. As expected, the naive bayes works good only for the text classification. So, it has the least accuracy than the rest of the models.</p>
+<p>On the other way, though the Random Forest has the best accuracy among the models, when we see the value, it is very low i.e. 41% which is not at all a good value. So, we need to either select a data set which is more accurate in key frame detection or we need to change the split ratio for training and test data and observe the models which suits best for the data and where we get more accuracy value.</p>
+
+**`Screenshots for model changed to split ratio as 70-30`**
+When we changed to 70-30 split ratio, the accuracy increased to almost double the value for random forest and it reached 98%
+
+
+![](https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/Lab%202/part2/documentation/random%20forest%20new.png)
+
+![](https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/Lab%202/part2/documentation/naive%20new.png)
  
 
 
