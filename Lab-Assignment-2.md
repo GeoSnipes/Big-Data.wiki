@@ -9,11 +9,13 @@ Part 1 includes these steps:
 <br><li>Breaks it up into seperate frames</li>
 <br><li>Get key frames from the list of frames</li>
 </ul></p>
+<img src="https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/Lab%202/part1/documentation/KeyFrameCode.png?raw=true" alt="KeyFrameCode">
 
 Then run Image Annotation, which:
 <p><ul><li>Pass these key frames onto Clarifai</li>
 <br><li>Once response is received, display the images with their respective description</li>
 </ul></p>
+<img src="https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/Lab%202/part1/documentation/ImageAnnotate.png?raw=true" alt="AnnotateCode">
 
 <hr>
 <h1>Lab 2 Part 2</h1>
