@@ -26,9 +26,7 @@ public static void main(String args[]){
             File outputFile = new File(name);
 
             try {
-
                 ImageIO.write(bufferedFrame, "jpg", outputFile);
-
             } catch (IOException e) {
                 e.printStackTrace();
             }
@@ -82,7 +80,7 @@ Then run Image Annotation, which:
 <pre>
 public class ImageAnnotation {
     public static void main(String[] args) throws IOException {
-        final ClarifaiClient client = new ClarifaiBuilder("KKQIegBW9uOl_3vaMSzqq4QCfPNyNBvB7XNBz1vE", "xsY48eiDhhsFo5M7HE3F71ZYkB_tEQmemlWekTgG")
+        final ClarifaiClient client = new ClarifaiBuilder("****************************************", "*****************************")
                 .client(new OkHttpClient())
                 .buildSync();
         client.getToken();
