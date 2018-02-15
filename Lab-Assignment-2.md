@@ -83,7 +83,13 @@ There are 2 main parameters which are very important in the random forest. They 
 **`Output for Random Forest`**
 ![](https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/Lab%202/part2/documentation/best%20param%20RF.png)
 
+
 <hr><hr>
+<p><ul><li><span>Naive Bayes</li>
+<p>This model is typically used for document classification. This just splits the data set into training and test data and then compare the training data set w.r.t. test data set. It takes an RDD of labelled point and an optional parameter lambda as input and we need to specify the model type parameter which is default taken as "multinomial".</p>
+
+**`Naive Bayes Code Snippet and Output:`**
+![](https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/Lab%202/part2/documentation/Naive%20code%20and%20ouptut.png)
 
  
 
