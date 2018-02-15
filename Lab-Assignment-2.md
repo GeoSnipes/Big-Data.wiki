@@ -39,6 +39,28 @@ Then run Image Annotation, which:
 <hr>
 
 **`Steps of Implementation:`**
+<p><ul><li><span>Decision Tree</li>
+<p>The recursive tree construction is stopped at a node when one of the following conditions is met:</p>
+
+* The node depth is equal to the maxDepth training parameter.
+* No split candidate leads to an information gain greater than minInfoGain.
+* No split candidate produces child nodes which each have at least minInstancesPerNode training instances.
+
+
+There are some problem specification parameters which are used to solve the data set. They are:
+* **algo:** Type of decision tree
+* **numClasses:** Number of Classes
+* **categoricalFeaturesInfo:** specifies categorical features and number of categorical features each of the feature can take.
+<p>For example, Map(0 -> 2, 4 -> 10) specifies that feature 0 is binary (taking values 0 or 1) and that feature 4 has 10 categories (values {0, 1, ..., 9}). Note that feature indices are 0-based: features 0 and 4 are the 1st and 5th elements of an instance’s feature vector.</p>
+
+**`Code Snippet for Decision Tree:`**
+![](https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/Lab%202/part2/documentation/DT1.png)
+![](https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/Lab%202/part2/documentation/DT2.png)
+
+**`Output for Decision Tree`**
+![](https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/Lab%202/part2/documentation/DT%20output.png)
+
+<hr><hr>
 <p><ul><li><span>Random Forest</li>
 This model traines a set of decision trees separately in order to ensure a parallel training. This injects randomness into the training process so that each decision tree behaves different. This combining reduces the variance of the predictions which improves the performance on test data.
 
@@ -50,8 +72,20 @@ While coming to prediction, it aggregates all the decision trees and outputs the
 
 There are 2 main parameters which are very important in the random forest. They are numTrees and maxDepth. As the name indicates, numTrees is the count of decision trees and maxDepth denotes the maximum depth of all the decision trees taken into consideration.
 
-**`Code Snippet for Random Forest:`** 
+**`Code Snippet for Random Forest:`**
+![](https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/Lab%202/part2/documentation/RF1.png)
+<br>
+![](https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/Lab%202/part2/documentation/RF2.png)
+<br>
+![](https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/Lab%202/part2/documentation/RF3.png)
+<br>
 
+**`Output for Random Forest`**
+![](https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/Lab%202/part2/documentation/best%20param%20RF.png)
+
+<hr><hr>
+
+ 
 
 
 
