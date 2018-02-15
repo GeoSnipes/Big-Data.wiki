@@ -9,13 +9,116 @@ Part 1 includes these steps:
 <br><li>Breaks it up into seperate frames</li>
 <br><li>Get key frames from the list of frames</li>
 </ul></p>
-<img src="https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/Lab%202/part1/documentation/KeyFrameCode.png?raw=true" alt="KeyFrameCode">
+<pre>
+public static void main(String args[]){
+        String path = "input/food.mkv";
+        Frames(path);
+        MainFrames();
+    }
 
+    public static void Frames(String path){
+        video = new XuggleVideo(new File(path));
+        int j=0;
+        for (MBFImage mbfImage : video) {
+            BufferedImage bufferedFrame = ImageUtilities.createBufferedImageForDisplay(mbfImage);
+            j++;
+            String name = "output/frames/new" + j + ".jpg";
+            File outputFile = new File(name);
+
+            try {
+
+                ImageIO.write(bufferedFrame, "jpg", outputFile);
+
+            } catch (IOException e) {
+                e.printStackTrace();
+            }
+            MBFImage b = mbfImage.clone();
+            imageList.add(b);
+            timeStamp.add(video.getTimeStamp());
+        }
+    }
+
+    public static void MainFrames(){
+        for (int i=0; i<imageList.size() - 1; i++)
+        {
+            MBFImage image1 = imageList.get(i);
+            MBFImage image2 = imageList.get(i+1);
+            DoGSIFTEngine engine = new DoGSIFTEngine();
+            LocalFeatureList<Keypoint> queryKeypoints = engine.findFeatures(image1.flatten());
+            LocalFeatureList<Keypoint> targetKeypoints = engine.findFeatures(image2.flatten());
+            RobustAffineTransformEstimator modelFitter = new RobustAffineTransformEstimator(5.0, 1500,
+                    new RANSAC.PercentageInliersStoppingCondition(0.5));
+            LocalFeatureMatcher<Keypoint> matcher = new ConsistentLocalFeatureMatcher2d<Keypoint>(
+                    new FastBasicKeypointMatcher<Keypoint>(8), modelFitter);
+            matcher.setModelFeatures(queryKeypoints);
+            matcher.findMatches(targetKeypoints);
+            double size = matcher.getMatches().size();
+            mainPoints.add(size);
+            System.out.println(size);
+        }
+        Double max = Collections.max(mainPoints);
+        for(int i=0; i<mainPoints.size(); i++){
+            if(((mainPoints.get(i))/max < 0.01) || i==0){
+                Double name1 = mainPoints.get(i)/max;
+                BufferedImage bufferedFrame = ImageUtilities.createBufferedImageForDisplay(imageList.get(i+1));
+                String name = "output/mainframes/" + i + "_" + name1.toString() + ".jpg";
+                File outputFile = new File(name);
+                try {
+                    ImageIO.write(bufferedFrame, "jpg", outputFile);
+                } catch (IOException e) {
+                    e.printStackTrace();
+                }
+            }
+        }
+    }
+</pre>
+<img src="https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/Lab%202/part1/documentation/mainframeComparisonSample.png?raw=true" alt="mainframe method output">
+The mainframe method outputs its calculated value of each frame. It then uses this info to save only frames that are drastically different based on its value.
+<br><br>
 Then run Image Annotation, which:
 <p><ul><li>Pass these key frames onto Clarifai</li>
 <br><li>Once response is received, display the images with their respective description</li>
 </ul></p>
-<img src="https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/Lab%202/part1/documentation/ImageAnnotate.png?raw=true" alt="AnnotateCode">
+<pre>
+public class ImageAnnotation {
+    public static void main(String[] args) throws IOException {
+        final ClarifaiClient client = new ClarifaiBuilder("KKQIegBW9uOl_3vaMSzqq4QCfPNyNBvB7XNBz1vE", "xsY48eiDhhsFo5M7HE3F71ZYkB_tEQmemlWekTgG")
+                .client(new OkHttpClient())
+                .buildSync();
+        client.getToken();
+
+        File file = new File("output/mainframes");
+        File[] files = file.listFiles();
+        for (int i=0; i<files.length;i++){
+            ClarifaiResponse response = client.getDefaultModels().generalModel().predict()
+                    .withInputs(
+                            ClarifaiInput.forImage(ClarifaiImage.of(files[i]))
+                    )
+                    .executeSync();
+            List<ClarifaiOutput<Concept>> predictions = (List<ClarifaiOutput<Concept>>) response.get();
+            MBFImage image = ImageUtilities.readMBF(files[i]);
+            int x = image.getWidth();
+            int y = image.getHeight();
+
+            System.out.println("*************" + files[i] + "***********");
+            List<Concept> data = predictions.get(0).data();
+            for (int j = 0; j < data.size(); j++) {
+                System.out.println(data.get(j).name() + " - " + data.get(j).value());
+                image.drawText(data.get(j).name(), (int)Math.floor(Math.random()*x), (int) Math.floor(Math.random()*y), HersheyFont.ASTROLOGY, 20, RGBColour.RED);
+            }
+            DisplayUtilities.displayName(image, "image" + i);
+        }
+
+    }
+}
+</pre>
+<img src="https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/Lab%202/part1/documentation/annotationSample.png" alt="image annotation raw output">
+Using the Clarifai API, it sends the main frames off to Clarifai which then responds which each images description/annotation.
+
+<img src="https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/Lab%202/part1/documentation/imgAnnotateOutput.png" alt="image annotation image output">
+Based on each main frame image, display it and add its annotation randomly on the image.
+
+
 
 <hr>
 <h1>Lab 2 Part 2</h1>
