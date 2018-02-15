@@ -6,8 +6,8 @@
 Part 1 includes these steps:
 <br>Run KeyFrameDetection, which:
 <p><ul><li><span>Takes a video</li>
-<br><li>Breaks it up into seperate frames</li>
-<br><li>Get key frames from the list of frames</li>
+<li>Breaks it up into seperate frames</li>
+<li>Get key frames from the list of frames</li>
 </ul></p>
 <pre>
 public static void main(String args[]){
@@ -77,7 +77,7 @@ The mainframe method outputs its calculated value of each frame. It then uses th
 <br><br>
 Then run Image Annotation, which:
 <p><ul><li>Pass these key frames onto Clarifai</li>
-<br><li>Once response is received, display the images with their respective description</li>
+<li>Once response is received, display the images with their respective description</li>
 </ul></p>
 <pre>
 public class ImageAnnotation {
