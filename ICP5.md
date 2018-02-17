@@ -101,7 +101,7 @@ A few of the predictions given:
 
 
 Below is the best confusion matrix generated. It has been formatted to make it more readable but it was taken straight from the console. 
-Our model had a prediction accuracy of 88%.
+Our model had a prediction accuracy of 64%.
 <img src="https://github.com/GeoSnipes/Big-Data/blob/master/ICP/icp5/documentation/bestmodelRandomForrestConfusionMatrix.png" alt="random forest confusion matrix">
 
 **Source Code for Part 1:** https://github.com/GeoSnipes/Big-Data/tree/master/ICP/icp5/src/image_classification/src/main/scala
