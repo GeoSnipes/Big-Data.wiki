@@ -44,7 +44,7 @@ object SimpleServer {
 </pre>
 <img src="https://github.com/GeoSnipes/Big-Data/blob/master/ICP/icp5/documentation/simpleserver_run.png" alt="simepleserver code">
 
-The prediction web server is binded to port 8080. Oncce it recieves an image, it calls IPapp which actually runs the various methods to come up with a prediction.
+The prediction web server is binded to port 8080. Once it receives an image, it calls IPapp which actually runs the various methods to come up with a prediction.
 <br><br>
 
 <pre>
