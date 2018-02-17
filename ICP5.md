@@ -97,7 +97,7 @@ A few of the predictions given:
 <li><img src="https://github.com/GeoSnipes/Big-Data/blob/master/ICP/icp5/documentation/test7pred.png" alt="pred7"></li>
 <li><img src="https://github.com/GeoSnipes/Big-Data/blob/master/ICP/icp5/documentation/test5pred.png" alt="pred5"></li>
 <li><img src="https://github.com/GeoSnipes/Big-Data/blob/master/ICP/icp5/documentation/test4pred.png" alt="pred4"></li>
-<li><img src="https://github.com/GeoSnipes/Big-Data/blob/master/ICP/icp5/documentation/test2pred.png" alt="pred2"></li></ul>
+<li><img src="https://github.com/GeoSnipes/Big-Data/blob/master/ICP/icp5/documentation/test6pred.png" alt="pred6"></li></ul>
 
 
 **Source Code for Part 1:** https://github.com/GeoSnipes/Big-Data/tree/master/ICP/icp5/src/image_classification/src/main/scala
