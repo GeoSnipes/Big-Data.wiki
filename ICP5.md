@@ -100,5 +100,8 @@ A few of the predictions given:
 <li><img src="https://github.com/GeoSnipes/Big-Data/blob/master/ICP/icp5/documentation/test6pred.png" alt="pred6"></li></ul>
 
 
+Below is the best confusion matrix generated. It has been formatted to make it more readable but it was taken straight from the console. 
+<img src="https://github.com/GeoSnipes/Big-Data/blob/master/ICP/icp5/documentation/bestmodelRandomForrestConfusionMatrix.png" alt="random forest confusion matrix">
+
 **Source Code for Part 1:** https://github.com/GeoSnipes/Big-Data/tree/master/ICP/icp5/src/image_classification/src/main/scala
 
