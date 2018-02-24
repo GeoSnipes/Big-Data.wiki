@@ -34,11 +34,11 @@ Here, we will first start off with the feature extraction. First, we have taken 
 
 So, from the video, we extracted 3 food categories given in separate text files. The o/p looks like this.
 
-`**Hamburger:**`
+**`Hamburger:`**
 ![](https://github.com/GeoSnipes/Big-Data/blob/master/ICP/icp6/documentation/Hamburger.png)
 
-`**Pizza:**`
+**`Pizza:`**
 ![](https://github.com/GeoSnipes/Big-Data/blob/master/ICP/icp6/documentation/Pizza.png)
 
-`**Fries:**`
+**`Fries:`**
 ![](https://github.com/GeoSnipes/Big-Data/blob/master/ICP/icp6/documentation/Fries.png)
