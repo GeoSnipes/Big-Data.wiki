@@ -9,9 +9,6 @@
 <p>Use the video key frames from previous assignment for Image Classification/Object Detection Problem. Handle fuzzy classification/object detection task using at least two classification algorithms (e.g., Decision Tree, Random Forest, Naïve Bayes). Report the accuracy and confusion matrix obtained. </p>
 
 <hr>
-* Random Forest
-* Decision Tree
-* Naive Bayes
 
 **`Features:`**
 <p><ul><li><span>Random Forest</li>
