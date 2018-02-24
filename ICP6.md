@@ -15,3 +15,7 @@
 <p>This method is one of the most successful machine learning models for classification and regression. In order to reduce the overfitting limitation, it combines many decision trees. It also handles categorical fashion in a similar way the decision trees handle. It also supports multi class classification. It doesn't require feature scaling. It can also capture both linear and non-linear feature interactions.</p>
 <br><li>Decision Tree</li>
 <p>Decision trees are widely used since they are easy to interpret, handle categorical features, extend to the multiclass classification setting, do not require feature scaling, and are able to capture non-linearities and feature interactions. Tree ensemble algorithms such as random forests and boosting are among the top performers for classification and regression tasks.</p>
+<br><li>Fuzzy classification</li>
+<p>Fuzzy classification is the process of grouping elements into a fuzzy set whose membership function is defined by the truth value of a fuzzy propositional function. The membership function is computed the percentage (confidence rate) of matched features of images compared with features of each category. The confidence rate tells if a image belongs to a particular category.</p>
+
+<hr>
