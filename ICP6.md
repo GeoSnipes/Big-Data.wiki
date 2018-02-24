@@ -59,5 +59,5 @@ So, from the video, we extracted 3 food categories given in separate text files.
 
 For both the random forest and the decision tree, we get 33.3 % accuracy which says that this model is not at all a good model for the classification of this data or data is too low.
 
-[Source Code Link](https://github.com/GeoSnipes/Big-Data/tree/master/ICP/icp6/src/CS5542-Tutorial3B-SourceCode)
+[Click here for Source Code](https://github.com/GeoSnipes/Big-Data/tree/master/ICP/icp6/src/CS5542-Tutorial3B-SourceCode)
 
