@@ -32,6 +32,7 @@ Here, we will first start off with the feature extraction. First, we have taken 
 
 ![](https://github.com/GeoSnipes/Big-Data/blob/master/ICP/icp6/documentation/Categories.png)
 
+### **Feature Extraction:**
 So, from the video, we extracted 3 food categories given in separate text files. The o/p looks like this.
 
 **`Hamburger:`**
