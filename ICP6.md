@@ -27,4 +27,18 @@
 <p>A confusion matrix is a table that is often used to describe the performance of a classification model (or "classifier") on a set of test data for which the true values are known. The confusion matrix itself is relatively simple to understand, but the related terminology can be confusing.</p>
 <hr>
 
+**Input Data:**
+Here, we will first start off with the feature extraction. First, we have taken a "sample.mkv" video file which consists of different kinds of foods. What we do over here is, we create key frames and we can see that it identifies the key frames with the pink spots which pops up in a box. Here, we are categorizing the images into 3 categories namely "Pizza", "Fries" and "HamBurger".
 
+![](https://github.com/GeoSnipes/Big-Data/blob/master/ICP/icp6/documentation/Categories.png)
+
+So, from the video, we extracted 3 food categories given in separate text files. The o/p looks like this.
+
+`**Hamburger:**`
+![](https://github.com/GeoSnipes/Big-Data/blob/master/ICP/icp6/documentation/Hamburger.png)
+
+`**Pizza:**`
+![](https://github.com/GeoSnipes/Big-Data/blob/master/ICP/icp6/documentation/Pizza.png)
+
+`**Fries:**`
+![](https://github.com/GeoSnipes/Big-Data/blob/master/ICP/icp6/documentation/Fries.png)
