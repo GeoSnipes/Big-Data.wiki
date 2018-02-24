@@ -43,3 +43,21 @@ So, from the video, we extracted 3 food categories given in separate text files.
 
 **`Fries:`**
 ![](https://github.com/GeoSnipes/Big-Data/blob/master/ICP/icp6/documentation/Fries.png)
+
+<hr>
+<hr>
+
+### **Image Classification:**
+<p>Coming to the image classification, the first thing we need to have is the training data and the test data. For this, the "features.txt" will be the training data and the "hamburger.txt" , "pizza.txt", and "fries.txt" together will be the test data.</p>
+
+<p>In this assignment, we are using Random Forest and the Decision Tree as the 2 classification methods.</p>
+
+**`Decision Tree:`**
+![](https://github.com/GeoSnipes/Big-Data/blob/master/ICP/icp6/documentation/Dec%20Tree.png)
+
+**Summary:**
+
+For both the random forest and the decision tree, we get 33.3 % accuracy which says that this model is not at all a good model for the classification of this data or data is too low.
+
+[Source Code Link](https://github.com/GeoSnipes/Big-Data/tree/master/ICP/icp6/src/CS5542-Tutorial3B-SourceCode)
+
