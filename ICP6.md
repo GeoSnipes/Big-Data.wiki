@@ -47,6 +47,26 @@ So, from the video, we extracted 3 food categories given in separate text files.
 <hr>
 <hr>
 
+**Bounding Box outputs:**
+**`Fries:`**
+![](https://github.com/GeoSnipes/Big-Data/blob/master/ICP/icp6/documentation/fries1.png)
+
+![](https://github.com/GeoSnipes/Big-Data/blob/master/ICP/icp6/documentation/fries2.png)
+
+![](https://github.com/GeoSnipes/Big-Data/blob/master/ICP/icp6/documentation/fries3.png)
+
+<hr>
+
+**`Pizza:`**
+![](https://github.com/GeoSnipes/Big-Data/blob/master/ICP/icp6/documentation/pizza1.png)
+
+![](https://github.com/GeoSnipes/Big-Data/blob/master/ICP/icp6/documentation/pizza2.png)
+
+<hr>
+
+**`Hamburger:`**
+![](https://github.com/GeoSnipes/Big-Data/blob/master/ICP/icp6/documentation/ham1.png)
+
 ### **Image Classification:**
 <p>Coming to the image classification, the first thing we need to have is the training data and the test data. For this, the "features.txt" will be the training data and the "hamburger.txt" , "pizza.txt", and "fries.txt" together will be the test data.</p>
 
