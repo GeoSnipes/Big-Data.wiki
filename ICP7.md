@@ -8,3 +8,7 @@ and report its
 * b. Testing Cost and 
 * c. Absolute Mean Square Loss Difference.
 
+### Tensor Flow:
+
+
+![](https://github.com/GeoSnipes/Big-Data/blob/master/ICP/icp7/Documentation/TensorFlow%20diag.JPG)
