@@ -46,6 +46,8 @@ Note: Models need a lot more training data to actually produce a good accuracy r
 
 <hr><hr><br><br>
 
+### **Lab 3 Part 2**
+
 ### **Image classification/object detection using Clarifai API** 
 
 **Clarifai API:** This is a powerful visual recognition API. Its main features are:
