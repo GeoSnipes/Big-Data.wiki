@@ -29,11 +29,12 @@
 
 <p>We then ran our object detection program on our sample video. It successfully found the images and showed them in a box. An example of object detection is:</p>
 <img src="https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/Lab%203/FuzzyImageClassificationScala/Documentation/pizza2.png?raw=true" height="400px">
+<img src="https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/Lab%203/FuzzyImageClassificationScala/Documentation/fries2.png?raw=true" height="400px">
 
 <br>
 <p>Now we ran the decision tree model and confusion matrix and accuracy was generated based on our model.</p>
 <img src="https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/Lab%203/FuzzyImageClassificationScala/Documentation/Dec%20Tree.png?raw=true" height="400px">
-<img src="https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/Lab%203/FuzzyImageClassificationScala/Documentation/fries2.png?raw=true" height="400px">
+
 <br>
 <p>Now we ran the random forrest model and confusion matrix and accuracy was generated based on our model.</p>
 <img src="https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/Lab%203/FuzzyImageClassificationScala/Documentation/RFconfusionmatrix.jpg?raw=true" height="400px">
