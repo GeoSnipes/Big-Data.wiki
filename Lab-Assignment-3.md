@@ -46,7 +46,7 @@ Note: Models need a lot more training data to actually produce a good accuracy r
 
 <hr><hr><br><br>
 
-### **Lab 3 Part 2**
+<h1>Lab 3 Part 2</h1>
 
 ### **Image classification/object detection using Clarifai API** 
 
