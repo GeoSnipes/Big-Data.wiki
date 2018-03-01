@@ -45,3 +45,14 @@
 Note: Models need a lot more training data to actually produce a good accuracy rating. Based on our dataset, based on our dataset, the accuracies given are not acceptable. A lot more training dataset is needed.
 
 <hr><hr><br><br>
+
+### **Image classification/object detection using Clarifai API** 
+
+**Clarifai API:** This is a powerful visual recognition API. Its main features are:
+* Automatically tag our images and video by content. It searches and analyzes our visual data without relying on additional text descriptions.
+* We can even find similar images too. 
+
+To generate the API key for Clarifai, we go to [https://www.clarifai.com/api](https://www.clarifai.com/api)
+
+
+
