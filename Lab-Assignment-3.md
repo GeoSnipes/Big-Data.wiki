@@ -4,30 +4,30 @@
 <hr>
 <h1>Lab 3 Part 1</h1>
 
-<p>Use   the   project   dataset   for   Image   Classification/Object   Detection   Problem.   Handle fuzzy classification/ object detection task using at least two classification algorithms (e.g.,  Decision  Tree, Random Forest, Naïve Bayes). Report the accuracy and confusion matrix obtained.In the Wiki Page, include a brief description of your dataset and your approach and results for image classification.</p>
+<p>Use the project dataset for Image Classification or Object Detection Problem. Handle fuzzy classification/ object detection task using at least two classification algorithms (e.g.,  Decision  Tree, Random Forest, Naïve Bayes). Report the accuracy and confusion matrix obtained.In the Wiki Page, include a brief description of your dataset and your approach and results for image classification.</p>
 
 <h3>Decision Tree Model</h3>
-<p>Decision Trees (DTs) are a non-parametric supervised learning method used for classification and regression. The goal is to create a model that predicts the value of a target variable by learning simple decision rules inferred from the data features.</p>
+<p>Decision Trees (DTs) are a form of non-parametric supervised learning method used in classification and regression machine learning. The main objective is to develop a model that predicts the value of a target variable by learning simple decision rules inferred from the data features.</p>
 
 <h3>Random Forest Model</h3>
-<p>Random forests are learning a method for classification or regression. They operate by creating numerous decision tree and give you the best tree with the best result.</p>
+<p>Random forests use forms an ensemble technique for either classification or regression problems. They operate by creating numerous decision tree and give you the best tree with the best result.</p>
 
 <h3>Naive Bayes Model</h3>
 <p>Naive Bayes classifiers are a family of simple probabilistic classifiers based on applying Bayes theorem with strong independence assumptions between the features.</p>
 
 <h3>Confusion Matrix</h3>
-<p>A confusion matrix is a table that is often used to describe the performance of a classification model (or "classifier") on a set of test data for which the true values are known.</p>
+<p>A confusion matrix is a tabular representation of the performance of a classification model on a set of test data for which the true values are known.</p>
 
 <img src="http://www.dataschool.io/content/images/2015/01/confusion_matrix2.png">
 
 <hr>
-<p>First we ran our feature extraction on our three categories of training images: pizza, fries, and hamburgers. These categories are just a small sample of what will be in our fnal project</p>
+<p>First, we ran our feature extraction on our three categories of training images: pizza, fries, and hamburgers. These categories are just a small sample of what will be in our final project</p>
 <img src="https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/Lab%203/FuzzyImageClassificationScala/Documentation/Categories.png?raw=true" height="400px">
 
-<p>And these produced this feautures file.</p>
+<p>And these produced this features file.</p>
 <img src="https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/Lab%203/FuzzyImageClassificationScala/Documentation/features.jpg?raw=true" height="400px">
 
-<p>We then ran our object detection program on our sample video. It successfuly found the images and showed them in a box. An example of object detection is:</p>
+<p>We then ran our object detection program on our sample video. It successfully found the images and showed them in a box. An example of object detection is:</p>
 <img src="https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/Lab%203/FuzzyImageClassificationScala/Documentation/pizza2.png?raw=true" height="400px">
 
 <br>
