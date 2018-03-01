@@ -53,6 +53,31 @@ Note: Models need a lot more training data to actually produce a good accuracy r
 * We can even find similar images too. 
 
 To generate the API key for Clarifai, we go to [https://www.clarifai.com/api](https://www.clarifai.com/api)
+![](https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/Lab%203/AndroidImageClassificationusingClarifai/Documentation/Clarifai%20API.png)
 
+**`This is the source code in Android for calling Clarifai API:`**
+![](https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/Lab%203/AndroidImageClassificationusingClarifai/Documentation/source%20code.png)
 
+**`Home Page:`**
+![](https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/Lab%203/AndroidImageClassificationusingClarifai/Documentation/Clarifai%20Start.jpg)
 
+**`Selecting Photos from Gallery or Local:`**
+![](https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/Lab%203/AndroidImageClassificationusingClarifai/Documentation/Select%20from%20photos.jpg)
+
+![](https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/Lab%203/AndroidImageClassificationusingClarifai/Documentation/select%20options.jpg)
+
+**`Outputs for various examples:`**
+
+### Output 1: Driving License Board
+
+![](https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/Lab%203/AndroidImageClassificationusingClarifai/Documentation/example%201.jpg)
+
+### Output 2: Place with flag
+
+![](https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/Lab%203/AndroidImageClassificationusingClarifai/Documentation/example%202.jpg)
+
+### Output 3: Bicycle
+
+![](https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/Lab%203/AndroidImageClassificationusingClarifai/Documentation/example%203.jpg)
+
+[Click here for Source Code](https://github.com/GeoSnipes/Big-Data/tree/master/lab_assignments/Lab%203/AndroidImageClassificationusingClarifai/Source)
