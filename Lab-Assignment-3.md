@@ -48,7 +48,7 @@ Note: Models need a lot more training data to actually produce a good accuracy r
 
 <h1>Lab 3 Part 2</h1>
 
-### **Image classification/object detection using Clarifai API** 
+### **a. Image classification/object detection using Clarifai API** 
 
 **Clarifai API:** This is a powerful visual recognition API. Its main features are:
 * Automatically tag our images and video by content. It searches and analyzes our visual data without relying on additional text descriptions.
