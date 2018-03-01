@@ -43,7 +43,3 @@
 Note: Models need a lot more training data to actually produce a good accuracy rating. Based on our dataset, based on our dataset, the accuracies given are not acceptable. A lot more training dataset is needed.
 
 <hr><hr><br><br>
-<h1> Lab 3 Part 2 Android Application</h1>
-
-Clarifai API
-Clarifai provides image and video recognition as a service. It provides a simple avenue to predictions by having you just send it inputs ( image or video). It provides different models focus on what you want to be predicted. For my group, we will be using the food model.
