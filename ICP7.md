@@ -16,3 +16,21 @@ and report its
 <p> Tensor flow programs are usually structured into a construction phase, that assembles a graph, and an execution phase that uses a session to execute ops in the graph.</p>
 <p>The TensorFlow Python library has a default graph to which ops constructors add nodes. It relies on highly efficient C++ backend to do its computation which is called a session.</p>
 
+**Training and Testing Cost Calculation**
+![](https://github.com/GeoSnipes/Big-Data/blob/master/ICP/icp7/Documentation/Training%20and%20Testing%20Cost.png)
+
+**Mean Squared Error Calculation**
+![](https://github.com/GeoSnipes/Big-Data/blob/master/ICP/icp7/Documentation/Mean%20Squared%20Error.png)
+
+**Tensor Flow Output Without Noise:**
+
+**`Output 1:`**
+![](https://github.com/GeoSnipes/Big-Data/blob/master/ICP/icp7/Documentation/Normal%201.png)
+
+**`Output 2:`**
+![](https://github.com/GeoSnipes/Big-Data/blob/master/ICP/icp7/Documentation/Normal%202.png)
+
+**Tensor Flow Output With Noise:**
+![](https://github.com/GeoSnipes/Big-Data/blob/master/ICP/icp7/Documentation/Noise%20Addition.png)
+
+
