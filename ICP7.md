@@ -43,6 +43,8 @@ and report its
 **Summary:**
 <p> We found a couple of observations from the above outputs:</p>
 
+![](https://github.com/GeoSnipes/Big-Data/blob/master/ICP/icp7/Documentation/summary.JPG)
+
 1. Comparing the output 1 and output 2, we can see that, for the same input, the training cost, testing cost and the mean squared error has changed. This is because, if we observe the training input, linspace command generates 100 random points in the interval from 0 to 10. So, each time when we run the code, it generates different data points. So, for a different set of data points, the training cost,testing cost and mean squared error has been changed.
 
-2. When we added noise, the values have been chagned.
+2. When we added noise, the values have been changed.
