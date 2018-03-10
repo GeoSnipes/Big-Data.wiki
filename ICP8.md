@@ -24,6 +24,20 @@ Softmax Regression (synonyms: Multinomial Logistic, Maximum Entropy Classifier, 
 **Differences:**
 ![](https://github.com/GeoSnipes/Big-Data/blob/master/ICP/icp8/Documentation/differences.JPG)
 
+### `Inputs and Placeholders`
+<p>The placeholder_inputs() function creates two tf.placeholder ops that define the shape of the inputs, including the batch size, to the rest of the graph and into which the actual training examples will be fed.</p>
+
+Commands:
+* images_placeholder = tf.placeholder(tf.float32, shape=(batch_size,mnist.IMAGE_PIXELS))
+* labels_placeholder = tf.placeholder(tf.int32, shape=(batch_size))
+
+
+
+### `Feeds`
+<p>Feed mechanism is used for patching a tensor directly into any operation in the graph. A feed temporarily replaces the output of an operation with a tensor value. </p>
+
+
+
 
 
 
