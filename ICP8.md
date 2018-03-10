@@ -31,7 +31,33 @@ Commands:
 * images_placeholder = tf.placeholder(tf.float32, shape=(batch_size,mnist.IMAGE_PIXELS))
 * labels_placeholder = tf.placeholder(tf.int32, shape=(batch_size))
 
+<p>After creating placeholders for the data, the graph is built from the mnist.py file according to a 3-stage pattern: inference(), loss(), and training().</p>
 
+* inference() - Builds the graph as far as is required for running the network forward to make predictions. It takes the images placeholder as input and builds on top of it a pair of fully connected layers with ReLU activation followed by a ten node linear layer specifying the output logits.
+
+Commands:
+* hidden1 = tf.nn.relu(tf.matmul(images, weights) + biases)
+* hidden2 = tf.nn.relu(tf.matmul(hidden1, weights) + biases)
+* logits = tf.matmul(hidden2, weights) + biases
+
+* loss() - Adds to the inference graph the ops required to generate loss. First, the values from the labels_placeholder are converted to 64-bit integers. Then, a tf.nn.sparse_softmax_cross_entropy_with_logits op is added to automatically produce 1-hot labels from the labels_placeholder and compare the output logits from the inference() function with those 1-hot labels.
+
+Command:
+labels = tf.to_int64(labels)
+cross_entropy = tf.nn.sparse_softmax_cross_entropy_with_logits(
+    labels=labels, logits=logits, name='xentropy')
+
+It then uses tf.reduce_mean to average the cross entropy values across the batch dimension (the first dimension) as the total loss.
+
+loss = tf.reduce_mean(cross_entropy, name='xentropy_mean')
+
+* training() - Adds to the loss graph the ops required to compute and apply gradients. Firstly, it takes the loss tensor from the loss() function and hands it to a tf.summary.scalar, an op for generating summary values into the events file when used with a tf.summary.FileWriter (see below). In this case, it will emit the snapshot value of the loss every time the summaries are written out.
+
+Commands:
+tf.summary.scalar('loss', loss)
+optimizer = tf.train.GradientDescentOptimizer(learning_rate)
+
+<p>Once the graph is built, it can be iteratively trained and evaluated in a loop controlled by the user code in fully_connected_feed.py.</p>
 
 ### `Feeds`
 <p>Feed mechanism is used for patching a tensor directly into any operation in the graph. A feed temporarily replaces the output of an operation with a tensor value. </p>
