@@ -16,10 +16,10 @@
 
 The work flow goes in this way. 
 
-1. **Step 1**: Learn about the MNIST dataset
-1. Step 2: Read, load, parse dataset
-1. Step 3: Build CNN Model
-1. Step 4: Train the model
-1. Step 5: Evaluate the model
+1. **Step 1: Learn about the MNIST dataset**
+1. **Step 2: Read, load, parse dataset**
+1. **Step 3: Build CNN Model**
+1. **Step 4: Train the model**
+1. **Step 5: Evaluate the model**
 
 
