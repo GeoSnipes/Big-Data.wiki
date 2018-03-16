@@ -12,3 +12,14 @@
 1. Change the configuration of the CNN model. Use filter size 16,36 and 128 . Report the results.
 1. Show the tensor board of the tasks.
 
+### `Source Code Explanation:`
+
+The work flow goes in this way. 
+
+1. Step 1: Learn about the MNIST dataset
+1. Step 2: Read, load, parse dataset
+1. Step 3: Build CNN Model
+1. Step 4: Train the model
+1. Step 5: Evaluate the model
+
+
