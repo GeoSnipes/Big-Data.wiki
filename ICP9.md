@@ -71,10 +71,34 @@ The work flow goes in this way.
 **`1. Cross Entropy - Adam (32 features):`**
 ![](https://github.com/GeoSnipes/Big-Data/blob/master/ICP/icp9/Documentation/adam%20old/Screenshot%20(156).png)
 
-**`1. Gradient Descent - Adam (32 features):`**
+**`2. Gradient Descent - Adam (32 features):`**
 ![](https://github.com/GeoSnipes/Big-Data/blob/master/ICP/icp9/Documentation/adam%20old/Screenshot%20(157).png)
 
+**`1. Cross Entropy - AdaGrad (32 features):`**
+![](https://github.com/GeoSnipes/Big-Data/blob/master/ICP/icp9/Documentation/adagrad%20old/Screenshot%20(162).png)
 
+**`2. Gradient Descent - AdaGrad (32 features):`**
+![](https://github.com/GeoSnipes/Big-Data/blob/master/ICP/icp9/Documentation/adagrad%20old/Screenshot%20(163).png)
+
+**`3. Cross Entropy - Adam (16 features):`**
+![](https://github.com/GeoSnipes/Big-Data/blob/master/ICP/icp9/Documentation/adam%20new/Screenshot%20(170).png)
+
+**`3. Gradient Descent - Adam (16 features):`**
+![](https://github.com/GeoSnipes/Big-Data/blob/master/ICP/icp9/Documentation/adam%20new/Screenshot%20(171).png)
+
+**`1. Cross Entropy - AdaGrad (16 features):`**
+![](https://github.com/GeoSnipes/Big-Data/blob/master/ICP/icp9/Documentation/adagrad%20new/ada%20new%201.png)
+
+**`2. Gradient Descent - AdaGrad (16 features):`**
+![](https://github.com/GeoSnipes/Big-Data/blob/master/ICP/icp9/Documentation/adagrad%20new/ada%20new%202.png)
+
+
+
+**Source Code Link:**
+[https://github.com/GeoSnipes/Big-Data/tree/master/ICP/icp9/Source/MNIST_CNN/MNIST_CNN](https://github.com/GeoSnipes/Big-Data/tree/master/ICP/icp9/Source/MNIST_CNN/MNIST_CNN)
+
+**References:**
+* [https://www.tensorflow.org/api_docs/python/tf/](https://www.tensorflow.org/api_docs/python/tf/)
 
 
 
