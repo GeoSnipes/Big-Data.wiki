@@ -22,7 +22,7 @@
 ![](https://github.com/GeoSnipes/Big-Data/blob/master/ICP/icp9/Documentation/wb%20old.png)
 
 
-### 16 - feature map:
+### Defining Weight and bias by adding noise etc.:
 ![](https://github.com/GeoSnipes/Big-Data/blob/master/ICP/icp9/Documentation/wb%20new.png)
 
 **Shared Weights and Biases:**
