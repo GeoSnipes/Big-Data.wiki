@@ -14,7 +14,7 @@
 ####  Inception
 Inception-v3 is trained for the ImageNet Large Visual Recognition Challenge using the data from 2012. This is a standard task in computer vision, where models try to classify entire images into 1000 classes.
 <hr>
-# Running
+<h1>Running</h1>
 Adjusting the iterations to 100:
 <img src="https://github.com/GeoSnipes/Big-Data/blob/master/ICP/icp10/documentation/increment100.jpg?raw=true">
 <br><br>
