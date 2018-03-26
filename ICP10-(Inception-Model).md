@@ -31,10 +31,10 @@ The first image saw a 91.5% match of tulips.
 The second image saw a 49.6% match for roses and a 43.9% match for sunflowers.
 <img src='https://github.com/GeoSnipes/Big-Data/blob/master/ICP/icp10/documentation/testimage2.jpg?raw=true'>
 
-<br><br><br>
+<br><br>
 <h3>Tensorflow</h3>
-Tensorflow visualisations are as follows. The data is based off the 200 iteration run.:
-<br>
+Tensorflow visualisations are as follows. The data is based off the 200 iteration run:
+<br><br>
 Accuracy and Cross Entropy<br>
 <img src='https://github.com/GeoSnipes/Big-Data/blob/master/ICP/icp10/documentation/acc_and_crossentropy.jpg?raw=true'>
 <br><br>
