@@ -1,0 +1,31 @@
+<h4>Sub-Team Members</h4>
+<p>5-2 15 Naga Venkata Satya Pranoop Mutha</p><p>5-2 23 Geovanni West</p>
+
+<hr>
+<h1>ICP 10</h1>
+<hr>
+
+### `Objective:`
+<p>Using the inception model:</p>
+ 
+1. Train the given dataset(given in source code) for 100 iterations and report accuracy
+1. Provide TensorBoardvisualizations for Training, weights, loss etc. and validation.
+
+####  Inception
+Inception-v3 is trained for the ImageNet Large Visual Recognition Challenge using the data from 2012. This is a standard task in computer vision, where models try to classify entire images into 1000 classes.
+<hr>
+# Running
+Adjusting the iterations to 100:
+<img src="https://github.com/GeoSnipes/Big-Data/blob/master/ICP/icp10/documentation/increment100.jpg?raw=true">
+<br><br>
+Model training:
+Final test accuracy was 89.9%
+<img src='https://github.com/GeoSnipes/Big-Data/blob/master/ICP/icp10/documentation/trainAccuracy.jpg?raw=true'>
+<br><br>
+Self-test:
+The first image saw a 91.5% match of tulips.
+<img src='https://github.com/GeoSnipes/Big-Data/blob/master/ICP/icp10/documentation/testimg1.jpg?raw=true'>
+<br><br>
+The second image saw a 49.6% match for roses and a 43.9% match for sunflowers.
+<img src='https://github.com/GeoSnipes/Big-Data/blob/master/ICP/icp10/documentation/testimage2.jpg?raw=true'>
+
