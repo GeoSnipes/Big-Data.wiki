@@ -31,8 +31,20 @@ The second image saw a 49.6% match for roses and a 43.9% match for sunflowers.
 
 <br><br><br>
 <h3>Tensorflow</h3>
-<img src=''>
-<img src=''>
-<img src=''>
-https://github.com/GeoSnipes/Big-Data/blob/master/ICP/icp10/documentation/acc_and_crossentropy.jpg?raw=true
+Tensorflow visualisations are as follows:
+<br>
+Accuracy and Cross Entropy<br>
+<img src='https://github.com/GeoSnipes/Big-Data/blob/master/ICP/icp10/documentation/acc_and_crossentropy.jpg?raw=true'>
+<br><br>
+Activation<br>
+<img src='https://github.com/GeoSnipes/Big-Data/blob/master/ICP/icp10/documentation/activation.jpg?raw=true'>
+<br><br>
+Bias Mean<br>
+<img src='https://github.com/GeoSnipes/Big-Data/blob/master/ICP/icp10/documentation/bias_summary_mean.jpg?raw=true'>
+<br><br>
+Weights Mean<br>
+<img src='https://github.com/GeoSnipes/Big-Data/blob/master/ICP/icp10/documentation/weights_summary_mean.jpg?raw=true'>
+<br><br>
+Bias and weight Histogram<br>
+<img src='https://github.com/GeoSnipes/Big-Data/blob/master/ICP/icp10/documentation/bias_and_weights_histogram.jpg?raw=true'>
 
