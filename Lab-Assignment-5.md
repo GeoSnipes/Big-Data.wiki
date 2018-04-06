@@ -25,10 +25,15 @@
 
 <hr>
 <h2>Flask Web App Using Inception</h2>
+<p>The model does a good job in predicting the food.</p>
+<h3>Test1</h3>
 <img src="https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/Lab%205/Documentation/webapp1.png?raw=true">
 <img src="https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/Lab%205/Documentation/webapp1flask.png?raw=true">
+<p>Gave a 40% probabilty match that the food was caser salad</p><br>
+<h3>Test2</h3>
 <img src="https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/Lab%205/Documentation/webapp2.png?raw=true">
 <img src="https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/Lab%205/Documentation/webapp2flask.png?raw=true">
+<p>Gave a 52% probabilty match that the food was barbecue ribs. Can also motice that chicken wings was a not too far second with 29% probablity match.</p><br>
 
-<br><br><br>
+<br><br>
 [Click here for Source Code](https://github.com/GeoSnipes/Big-Data/tree/master/lab_assignments/Lab%205/Source)
