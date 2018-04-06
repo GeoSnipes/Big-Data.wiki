@@ -2,7 +2,7 @@
 <p>5-2 15 Naga Venkata Satya Pranoop Mutha</p><p>5-2 23 Geovanni West</p>
 
 <hr>
-<h1>Lab 4</h1>
+<h1>Lab 5</h1>
 <ul>Write a TensorFlow program for the following Task:<br>
 <li>1. UseCNN for your project dataset</li>
 <li>2. Use Inception Model on your dataset</li>
