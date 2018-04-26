@@ -37,5 +37,9 @@ The server then takes this data and runs Tensorflow to get a prediction and repl
 <li>sushi</li>
 </ul>
 <p>Each class contains about 300 images which was used to train the model.</p>
+<hr><hr><hr>
+<h2>Tensorflow Lite Application<h2>
+<p>This is where the problem lies. I am finding it difficult to convert my model into a tensorflow lite version. Please give me more time</p>
+
 
 
