@@ -16,4 +16,26 @@
 <img src="https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/Lab%206/Documentation/FlaskPredonAndroid.png?raw=true" height = "500px">
 <p>Response received from Web Server</p>
 
-<p>The server code was unchanged from Lab 5. New code was created in order to create a connection between the Android app and the Tensorflow Web Server.</p>
+<p>The server code was unchanged from Lab 5. <br><br>
+New code was created in order to create a connection between the Android app and the Tensorflow Web Server.
+The app takes a picture of the food and then converts it into base64 (used by the web server) and wrapped into a JSON formatted object. It then forwards this data to the server using the POST method.
+<br><br>
+The server then takes this data and runs Tensorflow to get a prediction and replies back with its best result.</p>
+
+<h4>Dataset</h4>
+<p>The dataset used in this assignment is 10 classes of different foods. The classes are images of 10 different categories are as follows:</p>
+<ul>
+<li>caesar_salad</li>
+<li>caprese_salad</li>
+<li>donuts</li>
+<li>dumplins</li>
+<li>frenchfries</li>
+<li>greek_salad</li>
+<li>guacamole</li>
+<li>hotdogs</li>
+<li>risotto</li>
+<li>sushi</li>
+</ul>
+<p>Each class contains about 300 images which was used to train the model.</p>
+
+
