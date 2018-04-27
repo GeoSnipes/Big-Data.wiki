@@ -2,8 +2,7 @@
 <p>5-2 15 Naga Venkata Satya Pranoop Mutha</p>
 <p>5-2 23 Geovanni West</p>
 
-<hr>
-<h1>If youre reading this, could you give me a 6hr extension</h1>
+<hr>>
 <h3>Create the Following Android Applications:</h3>
 <h5>
     <ul>
@@ -45,4 +44,7 @@
 
 <hr><br><br>
 <h2>Tensorflow Lite Application</h2>
-<p>This is where the problem lies. I am finding it difficult to convert my model into a tensorflow lite version. Please give me more time</p>
+<p>After getting our model converted we tested it and it successfully worked.</p>
+<img src="https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/Lab%206/Documentation/TFLite%20Fries.png?raw=true" height="500px"/>
+
+<p>It was noted that the longer the time given for the application to focus on the image the better the prediction probability became. For example, on first look it gave a 62% chance that it was french fries, then around 4 seconds later it had raised to 94%.</p>
