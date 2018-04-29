@@ -7,7 +7,9 @@ West, Geovanni- 23
 
 Pranoop Mutha - 15
 <hr>
-### Objective:
+
+**Objective:**
+
 * To write a TensorFlow program for the following Task.
 
 * Implement linear regression for your project dataset
