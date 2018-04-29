@@ -104,10 +104,47 @@ Now we use the trained model to test the accuracy of model.
 
 Accuracy of our model is 19.13%
 
+**Tensor Board Visualizations:**
+
 Launch the tensorboard to view the different Visualizations.
 
-tensorboard --logdir=train
+![](https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/Lab%204/Documentation/tensorcode.JPG)
 
+### Visualizations Outputs:
 
+**Main Graph:**
+
+The graph visualization helps to understand the complicated tensorflow computation.
+
+![](https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/Lab%204/Documentation/main%20graph.png)
+
+**Cross - entropy:**
+The cross entropy has decreased very slowly from approx. 2.30 in first epoch to approx. 2.21 in the 1000th epoch
+
+![](https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/Lab%204/Documentation/cross%20entropy.JPG)
+
+**Cross - hist Distribution and Histogram:**
+
+![](https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/Lab%204/Documentation/cross_hist.JPG)
+
+![](https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/Lab%204/Documentation/cross_hist%20new.JPG)
+
+**Bias Distributions and Histogram:**
+
+![](https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/Lab%204/Documentation/bias.JPG)
+
+![](https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/Lab%204/Documentation/bias%20new.JPG)
+
+**Max Weights Distribution and Histogram:**
+
+![](https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/Lab%204/Documentation/max%20weight.JPG)
+
+![](https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/Lab%204/Documentation/max%20weight%203d.JPG)
+
+**Weights Distribution and Histogram:**
+
+![](https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/Lab%204/Documentation/weights.JPG)
+
+![](https://github.com/GeoSnipes/Big-Data/blob/master/lab_assignments/Lab%204/Documentation/weights%203d.JPG)
 
 
